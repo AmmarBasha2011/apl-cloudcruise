@@ -1,0 +1,20 @@
+{
+  "name": "cloudcruise",
+  "package": "cloudcruise",
+  "version": "1.0.0",
+  "title": "مكتبة cloudcruise — مكتبة cloudcruise للغة APL للغة APL",
+  "description": "مكتبة cloudcruise للغة APL. كلمات عربية للغة APL تلف حزمة cloudcruise.",
+  "entry": "cloudcruise_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cloudcruise"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cloudcruise"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cloudcruise"
+}
