@@ -3,7 +3,7 @@
  "package": "cloudcruise",
  "version": "1.0.0",
  "title": "مكتبة cloudcruise للغة APL",
- "description": "مكتبة cloudcruise للغة APL. كلمات عربية للغة APL تلف حزمة cloudcruise.",
+ "description": "التعامل مع منصة CloudCruise بأسماء عربية: بدء التشغيلات وطلباتها وردودها.",
  "entry": "cloudcruise_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
